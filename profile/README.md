@@ -39,7 +39,7 @@ Note: Only official ROMs >Android 12 are listed.
 | ROM | Maintainer | isMaintained | Android Version | Download |
 |--------|---------|------------|--------|------|
 | Axion AOSP | [Sreeshankar K](https://github.com/sreeshankark) | true | 16 | https://www.axionos.org/download/avicii |
-| Project Infinity X | [Sreeshankar K](https://github.com/sreeshankark) | true | 16 | https://projectinfinity-x.com/downloads/avicii |
+| Project Infinity X | [Sreeshankar K](https://github.com/sreeshankark) | true | 17 | https://projectinfinity-x.com/downloads/avicii |
 | Lunaris AOSP | [lost // (dead)](https://github.com/lostsignal-50) | true | 16 | https://sourceforge.net/projects/ghosuto/files/avicii/ |
 | Project Matrixx | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/projectmatrixx/files/Android-16/avicii/ |
 | Project ASCP | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/project-ascp/files/avicii/ |
