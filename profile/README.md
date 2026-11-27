@@ -3,6 +3,7 @@
 ## Table of contents
 1. [About phone](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#about-phone)
 2. [Available custom roms](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-roms)
+3. [Available custom recoveries](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-recoveries)
 
 ## About phone
 OnePlus Nord (codename:- avicii) is the first upper mid-range non-flagship smartphone from OnePlus Technology Co., Ltd. released in the year 2020.
@@ -52,3 +53,12 @@ Note: Only official ROMs >Android 12 are listed.
 | crDroid | [Amol Amrit](https://github.com/amolamrit) | false | 14 | https://crdroid.net/downloads#avicii |
 | Ancient ROM | [Sreeshankar K](https://github.com/sreeshankark) | false | 13 | https://sourceforge.net/projects/ancientrom/files/avicii/ |
 | Pixel Experience | [Akshay Kakatkar](https://github.com/kakatkarakshay) | false | 13 | https://get.pixelexperience.org/avicii |
+
+## Available custom recoveries:
+
+| Recovery | Maintainer | isMaintained | Version | Download |
+|--------|---------|------------|--------|------|
+| TeamWin Recovery Project | [Sreeshankar K](https://github.com/sreeshankark) | true | 3.7.1_12-0 | https://github.com/OnePlus-Nord-OSS-Development/android_device_oneplus_avicii-teamwin/releases |
+| OrangeFox Recovery | [Sreeshankar K](https://github.com/sreeshankark) | true | R12.0_0 | https://github.com/OnePlus-Nord-OSS-Development/android_device_oneplus_avicii-orangefox/releases | 
+| PitchBlack Recovery | [Sreeshankar K](https://github.com/sreeshankark) | true | 4.0 | https://pitchblackrecovery.com/avicii/ |
+| OnePlus Recovery [TWRP Mod] | [Sreeshankar K](https://github.com/sreeshankark) | true | 3.7.1_12-0 | https://github.com/OnePlus-Nord-OSS-Development/android_device_oneplus_avicii-oneplusrecovery/releases | 
