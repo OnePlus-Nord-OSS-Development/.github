@@ -1,5 +1,10 @@
 <img src="https://raw.githubusercontent.com/sreeshankark/sreeshankark/main/images/1089254768729653251.png" align="center" /> 
 
+## Table of contents
+1. [About phone](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#about-phone)
+2. [Available custom roms](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-roms)
+
+## About phone
 OnePlus Nord (codename:- avicii) is the first upper mid-range non-flagship smartphone from OnePlus Technology Co., Ltd. released in the year 2020.
 
 The phone is available in 2 variants based on region: AC2001 (India) & AC2003 (European Union & Global)
@@ -33,7 +38,7 @@ The phone is available in 2 variants based on region: AC2001 (India) & AC2003 (E
 | Sensors | Accelerometer, Electronic compass, Gyroscope, Ambient light sensor, Proximity sensor, Sensor Core |
 | Extras | Bluetooth 5.1 (support aptX & aptX HD & LDAC & AAC), NFC enabled |
 
-# Available custom roms:
+## Available custom roms:
 Note: Only official ROMs >Android 12 are listed.
 
 | ROM | Maintainer | isMaintained | Android Version | Download |
