@@ -6,6 +6,7 @@
 3. [Available custom recoveries](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-recoveries)
 4. [Available custom kernels](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-kernels)
 5. [Documentation & guides](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#documentation--guides)
+6. [Telegram support groups](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#telegram-support-groups)
 
 ## About phone
 OnePlus Nord (codename:- avicii) is the first upper mid-range non-flagship smartphone from OnePlus Technology Co., Ltd. released in the year 2020.
@@ -48,7 +49,7 @@ Note: Only official ROMs >Android 12 are listed.
 |--------|---------|------------|--------|------|
 | Axion AOSP | [Sreeshankar K](https://github.com/sreeshankark) | true | 16 | https://www.axionos.org/download/avicii |
 | Project Infinity X | [Sreeshankar K](https://github.com/sreeshankark) | true | 17 | https://projectinfinity-x.com/downloads/avicii |
-| Lunaris AOSP | [lost // (dead)](https://github.com/lostsignal-50) | true | 16 | https://sourceforge.net/projects/ghosuto/files/avicii/ |
+| Lunaris AOSP | [Viaan Thakur](https://github.com/lostsignal-50) | true | 16 | https://sourceforge.net/projects/ghosuto/files/avicii/ |
 | Project Matrixx | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/projectmatrixx/files/Android-16/avicii/ |
 | Project ASCP | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/project-ascp/files/avicii/ |
 | Lineage OS | [Akshay Kakatkar](https://github.com/kakatkarakshay) | false | 14 | https://lineage-archive.timschumi.net/#avicii |
@@ -74,3 +75,10 @@ Note: Only official ROMs >Android 12 are listed.
 ## Documentation & guides:
 1. [Flash Oxygen OS 12.1 via custom recovery](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/Documentation/flash_oos121_via_custom_recovery.md)
 2. [Jio 5G fix](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/Documentation/jio_5g_fix.md)
+
+## Telegram support groups:
+1. [SK Prjkt by Sreeshankar K](https://t.me/skprjkt)
+2. [TechFibre Nord](https://t.me/tfnord)
+3. [BitTech Nord](https://t.me/bittechnord)
+4. [GCam Nord](https://t.me/GCamOnePlusNord)
+5. [NoEscape's basement by Viaan Thakur](https://t.me/noescape_aosp)
