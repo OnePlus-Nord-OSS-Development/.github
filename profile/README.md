@@ -4,6 +4,7 @@
 1. [About phone](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#about-phone)
 2. [Available custom roms](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-roms)
 3. [Available custom recoveries](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-recoveries)
+4. [Available custom kernels](https://github.com/OnePlus-Nord-OSS-Development/.github/blob/main/profile/README.md#available-custom-kernels)
 
 ## About phone
 OnePlus Nord (codename:- avicii) is the first upper mid-range non-flagship smartphone from OnePlus Technology Co., Ltd. released in the year 2020.
@@ -62,3 +63,9 @@ Note: Only official ROMs >Android 12 are listed.
 | OrangeFox Recovery | [Sreeshankar K](https://github.com/sreeshankark) | true | R12.0_0 | https://github.com/OnePlus-Nord-OSS-Development/android_device_oneplus_avicii-orangefox/releases | 
 | PitchBlack Recovery | [Sreeshankar K](https://github.com/sreeshankark) | true | 4.0 | https://pitchblackrecovery.com/avicii/ |
 | OnePlus Recovery [TWRP Mod] | [Sreeshankar K](https://github.com/sreeshankark) | true | 3.7.1_12-0 | https://github.com/OnePlus-Nord-OSS-Development/android_device_oneplus_avicii-oneplusrecovery/releases | 
+
+## Available custom kernels:
+
+| Kernel | Maintainer | isMaintained | Download |
+|--------|---------|------------|------|
+| NeverSettle Kernel | [Sreeshankar K](https://github.com/sreeshankark) | true | https://github.com/OnePlus-Nord-OSS-Development/android_kernel_oneplus_avicii/releases |
