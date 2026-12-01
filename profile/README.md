@@ -52,7 +52,7 @@ Note: Only official ROMs >Android 12 are listed.
 | Lunaris AOSP | [Viaan Thakur](https://github.com/lostsignal-50) | true | 16 | https://sourceforge.net/projects/ghosuto/files/avicii/ |
 | Project Matrixx | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/projectmatrixx/files/Android-16/avicii/ |
 | Project ASCP | [Kaveer Rana](https://github.com/Kaveer2009) | false | 16 | https://sourceforge.net/projects/project-ascp/files/avicii/ |
-| Lineage OS | [Akshay Kakatkar](https://github.com/kakatkarakshay) | false | 14 | https://lineage-archive.timschumi.net/#avicii |
+| Lineage OS | [Vivekachooz](https://github.com/Vivekachooz) | true | 17 | https://download.lineageos.org/devices/avicii/builds |
 | crDroid | [Amol Amrit](https://github.com/amolamrit) | false | 14 | https://crdroid.net/downloads#avicii |
 | Ancient ROM | [Sreeshankar K](https://github.com/sreeshankark) | false | 13 | https://sourceforge.net/projects/ancientrom/files/avicii/ |
 | Pixel Experience | [Akshay Kakatkar](https://github.com/kakatkarakshay) | false | 13 | https://get.pixelexperience.org/avicii |
